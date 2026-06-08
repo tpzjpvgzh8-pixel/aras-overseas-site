@@ -1,0 +1,48 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+html {
+  scroll-behavior: smooth;
+}
+
+@layer base {
+  body {
+    @apply bg-washi text-[#111111] antialiased;
+  }
+}
+
+@layer utilities {
+  .vertical-jp {
+    writing-mode: vertical-rl;
+    text-orientation: mixed;
+  }
+}
+
+@layer components {
+  .section-label {
+    @apply text-[10px] font-semibold tracking-[0.25em] uppercase text-akane mb-3 flex items-center gap-3;
+  }
+  .section-label::before {
+    content: '';
+    @apply inline-block w-6 h-px bg-akane;
+  }
+  .section-title {
+    @apply font-display text-4xl md:text-5xl font-light text-[#111111] leading-tight;
+  }
+  .section-body {
+    @apply text-[#5a5a5a] text-lg leading-relaxed;
+  }
+  .btn-primary {
+    @apply inline-block bg-[#111111] hover:bg-[#333] text-white font-sans font-medium text-sm tracking-widest uppercase px-10 py-4 transition-colors duration-300;
+  }
+  .btn-outline {
+    @apply inline-block border border-white text-white hover:bg-white hover:text-[#111111] font-sans font-medium text-sm tracking-widest uppercase px-10 py-4 transition-colors duration-300;
+  }
+  .btn-outline-dark {
+    @apply inline-block border border-[#111111] text-[#111111] hover:bg-[#111111] hover:text-white font-sans font-medium text-sm tracking-widest uppercase px-10 py-4 transition-colors duration-300;
+  }
+  .thin-rule {
+    @apply border-t border-[#111111]/10;
+  }
+}
